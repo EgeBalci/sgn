@@ -30,7 +30,7 @@ SGN is a polymorphic binary encoder for offensive security purposes such as gene
 
 
 > [!WARNING]  
-> The project recently ported to Rust. This port keeps the original design and behaviour but replaces the [keystone](https://www.keystone-engine.org/) text assembler with the pure-Rust [`iced-x86`](https://docs.rs/iced-x86) assembler, so **there are no native library dependencies** — it builds with a plain `cargo build`. Check out the [sgn-go](https://github.com/EgeBalci/amber/tree/sgn-go) branch for legacy Go version.
+> The project recently ported to Rust. This port keeps the original design and behaviour but replaces the [keystone](https://github.com/keystone-engine/keystone) text assembler with the pure-Rust [`iced-x86`](https://docs.rs/iced-x86) assembler, so **there are no native library dependencies** — it builds with a plain `cargo build`. Check out the [sgn-go](https://github.com/EgeBalci/amber/tree/sgn-go) branch for legacy Go version.
 
 
 ## Why?
